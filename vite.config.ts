@@ -6,7 +6,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
 
   return {
-    base: '/botcito/', // 👈 MUY IMPORTANTE para GitHub Pages
+    base: '/Bot-Plinng/', // 👈 MUY IMPORTANTE para GitHub Pages
 
     server: {
       port: 3000,
